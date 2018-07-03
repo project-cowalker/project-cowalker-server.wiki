@@ -87,13 +87,15 @@ Content-Type: application/json
 #### 잘못된 비밀번호
 ```json
 {
-    "message": "wrong password"
+    "message": "wrong password",
+    "token" : "undefined"
 }
 ```
 #### 잘못된 이메일
 ```json
 {
-    "message": "wrong email"
+    "message": "wrong email",
+    "token" : "undefined"
 }
 ```
 ---
