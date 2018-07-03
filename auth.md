@@ -41,7 +41,7 @@ GET | /signup/check?email=lkh2118@naver.com | 이메일 중복체크
 
 ### 요청 헤더
 
-    Content-Type: application/json
+    Content-Type : application/x-www-form-urlencoded
 
 ### 응답 바디
 
