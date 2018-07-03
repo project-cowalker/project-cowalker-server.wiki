@@ -37,7 +37,7 @@ Content-Type: application/json
 
   메소드 | 경로 | 짧은 설명
 --- | --- | ---
-POST | /signup/check?email=lkh2118@naver.com | 회원가입 
+POST | /signup/check?email=lkh2118@naver.com | 이메일 중복체크
 
 ### 요청 헤더
 
