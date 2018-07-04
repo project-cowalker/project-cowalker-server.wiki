@@ -37,7 +37,7 @@ authorization : token
 
 ```json
 {
-    "message": "success apply"
+    "message": "success"
 }
 ```
 
@@ -45,7 +45,7 @@ authorization : token
 
 ```json
 {
-    "message": "failed save answer"
+    "message": "database failure"
 }
 ```
 
