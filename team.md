@@ -41,7 +41,7 @@ start_date, end_date : String (-넣어서 보내주세요)
 #### token 없을 때
 ```json
 {
-    message: "access denied"
+    "message" : "access denied"
 }
 ```
 
