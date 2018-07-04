@@ -57,3 +57,78 @@ authorization : token
 }
 ```
 
+
+## 참여하기 조회
+
+| 메소드 | 경로   | 짧은 설명                                   |
+| ------ | ------ | ------------------------------------------- |
+| GET    | /apply | 로그인한 사용자가 지원한 참여하기 전체 조회 |
+
+### 요청 헤더
+
+```
+authorization : token
+```
+
+### 응답 바디
+
+#### 조회 성공
+
+```json
+[
+    {
+        "apply_idx": "5b3d2b1de440364e0ec136a9",
+        "introduce": "안녕하세요.저는 문지현입니다.",
+        "portfolio_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
+        "recruit_idx": "11",
+        "applicant_idx": "45",
+        "recruit_at": "2018-07-04T20:16:29.877Z",
+        "answers": [
+            {
+                "answer": "잘 할 수 있습니다.",
+                "question_idx": "1"
+            },
+            {
+                "answer": "뽑아주세요.",
+                "question_idx": "2"
+            }
+        ]
+    },
+    {
+        "apply_idx": "5b3d2b4be440364e0ec136ac",
+        "introduce": "안녕하세요.저는 봉구봉구입니다.",
+        "portfolio_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
+        "recruit_idx": "11",
+        "applicant_idx": "45",
+        "recruit_at": "2018-07-04T20:17:15.360Z",
+        "answers": [
+            {
+                "answer": "잘 할 수 있습니다.",
+                "question_idx": "1"
+            },
+            {
+                "answer": "뽑아주세요.",
+                "question_idx": "2"
+            }
+        ]
+    }
+]
+```
+
+#### 조회 실패
+
+```json
+{
+    "message": "database failure"
+}
+```
+
+#### token 없을 때
+
+```json
+{
+    message: "access denied"
+}
+```
+
+
