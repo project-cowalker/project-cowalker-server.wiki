@@ -1,99 +1,55 @@
-# 회원가입, 로그인
+# 팀원 모집
 
-## 회원가입
-
-메소드 | 경로 | 짧은 설명
---- | --- | ---
-POST | /signup | 회원가입 
+| 메소드 | 경로     | 짧은 설명 |
+| ------ | -------- | --------- |
+| POST   | /recruit | 팀원 모집 |
 
 ### 요청 헤더
-~~~
+
+```
 Content-Type: application/json
-~~~
+```
+
 ### 요청 바디
+
 ```json
 {
-	"email" : "bghgu@naver.com",
-	"password" : "1234",
-	"name" : "배다슬"
-}
-```
-### 응답 바디
-#### 중복된 이메일
-```json
-{
-    "message": "please check email"
-}
-```
-#### 회원가입 성공
-```json
-{
-    "message": "success"
+    "position" : "PM",
+    "start_date" : "2018-05-07",
+    "end_date" : "2018-05-08",
+    "number" : 4,
+    "task": "활동",
+    "activitiy" : "활동 시간 및 기간",
+    "reward" : "혜택 및 보상",
+    "area" : "활동 위치(상세주소)",
+    "ability" : "필요 역량과 기술",
+    "career":"요구 경력 및 경험",
+    "preference":"우대사항",
+    "comment" : "코멘트"
 }
 ```
 
+```json
+start_date, end_date : String (-넣어서 보내주세요)
+```
 
-## 이메일 중복체크
 
-  메소드 | 경로 | 짧은 설명
---- | --- | ---
-GET | /signup/check?email=lkh2118@naver.com | 이메일 중복체크
-
-### 요청 헤더
-
-    Content-Type : application/x-www-form-urlencoded
 
 ### 응답 바디
 
-#### 이메일 중복체크 실패(아이디가 이미 있을 경우)
+#### 모집 실패
 
-    {
-        "message": "Already Exists"
-    }
-
-#### 이메일 중복체크 성공
-
-    {
-        "message": "success"
-    }
-
-
-
-## 로그인
-
-메소드 | 경로 | 짧은 설명
---- | --- | ---
-POST | /signin | 로그인
-
-### 요청 헤더
-~~~
-Content-Type: application/json
-~~~
-### 요청 바디
 ```json
 {
-	"email" : "bghgu@naver.com",
-	"password" : "1234"
+    "message" : "fail"
 }
 ```
-### 응답 바디
-##### token이 있을 경우 header의 Authorization에 넣어서 통신해야 한다
+
+#### 모집 성공
+
 ```json
 {
-    "message": "login success",
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJpYXQiOjE0OTg3MTMxMjIsImV4cCI6MTUwMTMwNTEyMn0.bahoerjlnT8dJXVaqlsGhIgx6hDalLqkuBJee4a2Pto"
+    "message" : "success"
 }
 ```
-#### 잘못된 비밀번호
-```json
-{
-    "message": "wrong password"
-}
-```
-#### 잘못된 이메일
-```json
-{
-    "message": "wrong email"
-}
-```
----
+
