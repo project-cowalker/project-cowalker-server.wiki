@@ -58,6 +58,7 @@ authorization : token
 ```
 
 
+
 ## 참여하기 조회
 
 | 메소드 | 경로   | 짧은 설명                                   |
