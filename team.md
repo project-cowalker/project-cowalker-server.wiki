@@ -24,7 +24,7 @@ authorization : token
     "reward" : "혜택 및 보상",
     "area" : "활동 위치(상세주소)",
     "ability" : "필요 역량과 기술",
-	"career":"요구 경력 및 경험",
+    "career":"요구 경력 및 경험",
     "preference":"우대사항",
     "comment" : "코멘트",
     "question" : ["질문1", "질문2", "질문3" , ..]
