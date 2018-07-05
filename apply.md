@@ -155,7 +155,6 @@ authorization : token
 #### 조회 성공
 
 ```json
-[
     {
         "apply_idx": "5b3d2b1de440364e0ec136a9",
         "introduce": "안녕하세요.저는 문지현입니다.",
@@ -174,7 +173,6 @@ authorization : token
             }
         ]
     }
-]
 ```
 
 #### 조회 실패
