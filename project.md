@@ -120,9 +120,7 @@ Content-Type: application/json
 ### 요청 바디
 
 ```json
-{
-    
-}
+
 ```
 
 ### 응답 바디
