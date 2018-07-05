@@ -1,10 +1,10 @@
-# 프로젝트
+# 모집
 
-## 프로젝트 생성
+## 팀원 모집
 
-| 메소드 | 경로     | 짧은 설명     |
-| ------ | -------- | ------------- |
-| POST   | /project | 프로젝트 생성 |
+| 메소드 | 경로     | 짧은 설명 |
+| ------ | -------- | --------- |
+| POST   | /recruit | 팀원 모집 |
 
 ### 요청 헤더
 
@@ -17,15 +17,19 @@ authorization : 로그인 토큰 값
 
 ```json
 {
-    "title": "제목",
-    "summary": "요약 소개",
-    "area" : "지역",
-    "department" : "분야",
-    "aim" : "목적",
-    "explain": "설명",
-    "img" : [
-        이미지, 이미지 ... 배열
-    ]
+    "position" : "직책",
+    "start_date" : "시작 날짜",
+    "end_date" : "종료 날짜",
+    "number" : "팀원수",
+    "task": "활동",
+    "activitiy" : "활동 시간 및 기간",
+    "reward" : "혜택 및 보상",
+    "area" : "활동 위치(상세주소)",
+    "ability" : "필요 역량과 기술",
+    "career":"요구 경력 및 경험",
+    "preference":"우대사항",
+    "comment" : "코멘트",
+    "question" : ["질문1", "질문2", "질문3" , .. 배열]
 }
 ```
 
@@ -33,29 +37,37 @@ authorization : 로그인 토큰 값
 
 ```json
 {
-    "title": "코워커",
-    "summary": "팀 빌딩 플랫폼",
-    "area" : "서울",
-    "department" : "블록체인",
-    "aim" : "창업",
-    "explain": "팀 빌딩 플랫폼 입니다",
-    "img" : [
-        이미지, 이미지 ... 배열
-    ]
+    "position" : "PM",
+    "start_date" : "2018-05-07",
+    "end_date" : "2018-05-08",
+    "number" : 4,
+    "task": "활동",
+    "activitiy" : "활동 시간 및 기간",
+    "reward" : "혜택 및 보상",
+    "area" : "활동 위치(상세주소)",
+    "ability" : "필요 역량과 기술",
+    "career":"요구 경력 및 경험",
+    "preference":"우대사항",
+    "comment" : "코멘트",
+    "question" : ["질문1", "질문2", "질문3" , ..]
 }
+```
+
+```json
+start_date, end_date : String (-넣어서 보내주세요)
 ```
 
 ### 응답 바디
 
-#### 생성 성공
-
+#### token 없을 때
 ```json
 {
-    "message": "success"
+    "message" : "access denied"
 }
 ```
 
-#### 생성 실패
+
+#### 모집 실패
 
 ```json
 {
@@ -63,118 +75,10 @@ authorization : 로그인 토큰 값
 }
 ```
 
-#### token 없을 때
+#### 모집 성공
 
 ```json
 {
-    message: "access denied"
-}
-```
-
-## 프로젝트 수정
-
-| 메소드 | 경로                    | 짧은 설명     |
-| ------ | ----------------------- | ------------- |
-| PUT    | /project/{프로젝트_idx} | 프로젝트 수정 |
-
-### 요청 헤더
-
-```
-Content-Type: application/json
-```
-
-### 요청 바디
-
-```json
-{
-    "title": "제목",
-    "summary": "요약 소개",
-    "area" : "지역",
-    "department" : "분야",
-    "aim" : "목적",
-    "explain": "설명",
-    "img" : [
-        이미지, 이미지 ... 배열
-    ]
-}
-```
-
-### 요청 바디 예시
-
-```json
-{
-    "title": "코워커",
-    "summary": "팀 빌딩 플랫폼",
-    "area" : "서울",
-    "department" : "블록체인",
-    "aim" : "창업",
-    "explain": "팀 빌딩 플랫폼 입니다",
-    "img" : [
-        이미지, 이미지 ... 배열
-    ]
-}
-```
-
-### 응답 바디
-
-#### 수정 성공
-
-```json
-{
-    "message": "project updated"
-}
-```
-
-#### 수정 실패(프로젝트_idx값이 존재하지 않을 때)
-
-```json
-{
-    error: 'project not found'
-}
-```
-
-#### token 없을 때
-
-```json
-{
-    message: "access denied"
-}
-```
-
-## 프로젝트 삭제
-
-| 메소드 | 경로                    | 짧은 설명     |
-| ------ | ----------------------- | ------------- |
-| DELETE | /project/{프로젝트_idx} | 프로젝트 삭제 |
-
-### 요청 헤더
-
-```
-Content-Type: application/json
-```
-
-### 응답 바디
-
-#### 삭제 성공
-
-```json
-{
-    message : "delete success"
-}
-```
-
-#### 삭제 실패(프로젝트_idx값이 존재하지 않을 때)
-
-```json
-{
-    error : "Bad Request"
-}
-```
-
-#### token 없을 때
-
-```json
-{
-    message: "access denied"
+    "message": "success"
 }
 ```
