@@ -8,8 +8,8 @@
 
 ```json
 {
-    Content-Type: application/json
-    authorization : token
+    "Content-Type": "application/json"
+    "authorization" : "token"
 }
 ```
 
