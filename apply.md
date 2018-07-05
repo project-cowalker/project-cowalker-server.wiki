@@ -1,23 +1,35 @@
-# 참여하기
+# 지원서
 
-## 참여하기
+## 지원서 작성
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| POST   | /apply | 참여하기  |
+| POST   | /apply | 지원서 작성  |
 
 ### 요청 헤더
 
+```
+Content-Type: application/json
+authorization : 로그인 토큰 값
+```
+
+### 요청 바디
+
+* 안드로이드,웹은 portfolio_url에 파일 첨부, ios는 포트폴리오 링크
+
 ```json
 {
-    "Content-Type" : "application/json",
-    "authorization" : "token"
+	"introduce" : "소개",
+	"portfolio_url" : "포트폴리오 주소 혹은 포트폴리오 업로드",
+	"recruit_idx" : "모집 공고 id",
+	"answers" : [
+		{ "answer" : "1번째 질문의 대답"},
+		{ "answer" : "2번째 질문의 대답" }
+	]
 }
 ```
 
-###  [ 요청 값 ]
-
-### 요청 바디
+### 요청 바디 예시
 
 * 안드로이드,웹은 portfolio_url에 파일 첨부, ios는 포트폴리오 링크
 
@@ -27,8 +39,8 @@
 	"portfolio_url" : "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
 	"recruit_idx" : "11",
 	"answers" : [
-		{ "answer" : "잘 할 수 있습니다.", "question_idx" : "1" },
-		{ "answer" : "뽑아주세요.", "question_idx" : "2" }
+		{ "answer" : "잘 할 수 있습니다." },
+		{ "answer" : "뽑아주세요." }
 	]
 }
 ```
@@ -59,10 +71,6 @@
 }
 ```
 
-
-
-***
-
 ## 참여하기 조회
 
 | 메소드 | 경로   | 짧은 설명                                   |
@@ -72,10 +80,9 @@
 ### 요청 헤더
 
 ```
-authorization : token
+Content-Type: application/json
+authorization : 로그인 토큰 값
 ```
-
-### 응답 바디
 
 #### 조회 성공
 
@@ -136,8 +143,6 @@ authorization : token
 }
 ```
 
-***
-
 ## 참여하기 세부 조회
 
 | 메소드 | 경로              | 짧은 설명                                   |
@@ -147,10 +152,9 @@ authorization : token
 ### 요청 헤더
 
 ```
-authorization : token
+Content-Type: application/json
+authorization : 로그인 토큰 값
 ```
-
-### 응답 바디
 
 #### 조회 성공
 
@@ -190,7 +194,3 @@ authorization : token
     "message": "access denied"
 }
 ```
-
-
-
-
