@@ -22,10 +22,7 @@ authorization : 로그인 토큰 값
 	"introduce" : "소개",
 	"portfolio_url" : "포트폴리오 주소 혹은 포트폴리오 업로드",
 	"recruit_idx" : "모집 공고 id",
-	"answers" : [
-		{ "answer" : "1번째 질문의 대답"},
-		{ "answer" : "2번째 질문의 대답" }
-	]
+	"answers" : ["1번째 질문의 대답", "2번째 질문의 대답"]
 }
 ```
 
