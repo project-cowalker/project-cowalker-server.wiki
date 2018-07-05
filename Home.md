@@ -6,6 +6,6 @@ baseurl : bghgu.tk:3000/api/
 
  - [`/*` - 회원가입, 로그인](auth)
  - [`/project*` - 프로젝트](project)
- - [`/*` - 팀원 모집](team)
- - [`/*` - 참여하기](apply)
+ - [`/recruit*` - 팀원 모집](team)
+ - [`/apply*` - 참여하기](apply)
 
