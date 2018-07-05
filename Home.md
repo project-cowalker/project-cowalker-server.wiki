@@ -7,5 +7,5 @@ baseurl : bghgu.tk:3000/api/
  - [`/*` - 회원가입, 로그인, 이메일 체크](auth)
  - [`/project/*` - 프로젝트 생성, 수정, 삭제](project)
  - [`/recruit/*` - 팀원 모집 생성](recruit)
- - [`/apply/*` - 지원서 작성](apply)
+ - [`/apply/*` - 지원서 작성, 지원서 리스트 조회, 지원서 세부 조회](apply)
 
