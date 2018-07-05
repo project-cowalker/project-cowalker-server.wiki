@@ -22,7 +22,7 @@ authorization : token
     "department" : "개발자",
     "aim" : "창업",
     "explain": "블라블라블라",
-    "img_url" : [
+    "img" : [
         이미지, 이미지 ...
     ]
 }
