@@ -35,10 +35,7 @@ authorization : 로그인 토큰 값
 	"introduce" : "안녕하세요.저는 문지현입니다.",
 	"portfolio_url" : "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
 	"recruit_idx" : "11",
-	"answers" : [
-		{ "answer" : "잘 할 수 있습니다." },
-		{ "answer" : "뽑아주세요." }
-	]
+	"answers" : ["잘 할 수 있습니다.", "뽑아주세요."]
 }
 ```
 
@@ -92,16 +89,7 @@ authorization : 로그인 토큰 값
         "recruit_idx": "11",
         "applicant_idx": "45",
         "recruit_at": "2018-07-04T20:16:29.877Z",
-        "answers": [
-            {
-                "answer": "잘 할 수 있습니다.",
-                "question_idx": "1"
-            },
-            {
-                "answer": "뽑아주세요.",
-                "question_idx": "2"
-            }
-        ]
+        "answers": ["잘 할 수 있습니다.", "뽑아주세요."]
     },
     {
         "apply_idx": "5b3d2b4be440364e0ec136ac",
@@ -110,16 +98,7 @@ authorization : 로그인 토큰 값
         "recruit_idx": "11",
         "applicant_idx": "45",
         "recruit_at": "2018-07-04T20:17:15.360Z",
-        "answers": [
-            {
-                "answer": "잘 할 수 있습니다.",
-                "question_idx": "1"
-            },
-            {
-                "answer": "뽑아주세요.",
-                "question_idx": "2"
-            }
-        ]
+        "answers":["잘 할 수 있습니다.", "뽑아주세요."]
     }
 ]
 ```
@@ -163,16 +142,7 @@ authorization : 로그인 토큰 값
         "recruit_idx": "11",
         "applicant_idx": "45",
         "recruit_at": "2018-07-04T20:16:29.877Z",
-        "answers": [
-            {
-                "answer": "잘 할 수 있습니다.",
-                "question_idx": "1"
-            },
-            {
-                "answer": "뽑아주세요.",
-                "question_idx": "2"
-            }
-        ]
+        "answers": ["잘 할 수 있습니다.", "뽑아주세요."]
     }
 ```
 
