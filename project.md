@@ -19,9 +19,9 @@ authorization : token
 {
     "title": "같이 블라블라",
     "summary": "저는 블라블라",
-	"area" : "301",
-	"department" : "201",
-	"aim" : "101",
+    "area" : "서울",
+    "department" : "블록체인",
+    "aim" : "창업",
     "explain": "블라블라블라",
     "img" : [
         이미지, 이미지 ...
@@ -75,9 +75,9 @@ Content-Type: application/json
 {
     "title": "같이 블라블라",
     "summary": "저는 블라블라",
-	"area" : "301",
-	"department" : "201",
-	"aim" : "101",
+    "area" : "서울",
+    "department" : "블록체인",
+    "aim" : "창업",
     "explain": "블라블라블라",
     "img" : [
         이미지, 이미지 ...
