@@ -2,9 +2,9 @@
 
 ## 회원가입
 
-메소드 | 경로 | 짧은 설명
---- | --- | ---
-POST | /signup | 회원가입 
+| 메소드 | 경로    | 짧은 설명 |
+| ------ | ------- | --------- |
+| POST   | /signup | 회원가입  |
 
 ### 요청 헤더
 ~~~
@@ -35,13 +35,13 @@ Content-Type: application/json
 
 ## 이메일 중복체크
 
-  메소드 | 경로 | 짧은 설명
---- | --- | ---
-GET | /signup/check?email=lkh2118@naver.com | 이메일 중복체크
+| 메소드 | 경로                                  | 짧은 설명       |
+| ------ | ------------------------------------- | --------------- |
+| GET    | /signup/check?email=lkh2118@naver.com | 이메일 중복체크 |
 
 ### 요청 헤더
 
-    Content-Type : application/x-www-form-urlencoded
+    Content-Type : application/json
 
 ### 응답 바디
 
@@ -57,13 +57,11 @@ GET | /signup/check?email=lkh2118@naver.com | 이메일 중복체크
         "message": "success"
     }
 
-
-
 ## 로그인
 
-메소드 | 경로 | 짧은 설명
---- | --- | ---
-POST | /signin | 로그인
+| 메소드 | 경로    | 짧은 설명 |
+| ------ | ------- | --------- |
+| POST   | /signin | 로그인    |
 
 ### 요청 헤더
 ~~~
@@ -96,4 +94,3 @@ Content-Type: application/json
     "message": "wrong email"
 }
 ```
----
