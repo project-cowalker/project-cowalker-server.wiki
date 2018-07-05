@@ -8,7 +8,8 @@
 
 ### 요청 헤더
 
-```json{
+```json
+{
     "Content-Type" : "application/json",
     "authorization" : "token"
 }
