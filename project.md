@@ -10,21 +10,37 @@
 
 ```
 Content-Type: application/json
-authorization : token
+authorization : 로그인 토큰 값
 ```
 
 ### 요청 바디
 
 ```json
 {
-    "title": "같이 블라블라",
-    "summary": "저는 블라블라",
+    "title": "제목",
+    "summary": "요약 소개",
+    "area" : "지역",
+    "department" : "분야",
+    "aim" : "목적",
+    "explain": "설명",
+    "img" : [
+        이미지, 이미지 ... 배열
+    ]
+}
+```
+
+### 요청 바디 예시
+
+```json
+{
+    "title": "코워커",
+    "summary": "팀 빌딩 플랫폼",
     "area" : "서울",
     "department" : "블록체인",
     "aim" : "창업",
-    "explain": "블라블라블라",
+    "explain": "팀 빌딩 플랫폼 입니다",
     "img" : [
-        이미지, 이미지 ...
+        이미지, 이미지 ... 배열
     ]
 }
 ```
@@ -55,8 +71,6 @@ authorization : token
 }
 ```
 
-
-
 ## 프로젝트 수정
 
 | 메소드 | 경로                    | 짧은 설명     |
@@ -73,14 +87,30 @@ Content-Type: application/json
 
 ```json
 {
-    "title": "같이 블라블라",
-    "summary": "저는 블라블라",
+    "title": "제목",
+    "summary": "요약 소개",
+    "area" : "지역",
+    "department" : "분야",
+    "aim" : "목적",
+    "explain": "설명",
+    "img" : [
+        이미지, 이미지 ... 배열
+    ]
+}
+```
+
+### 요청 바디 예시
+
+```json
+{
+    "title": "코워커",
+    "summary": "팀 빌딩 플랫폼",
     "area" : "서울",
     "department" : "블록체인",
     "aim" : "창업",
-    "explain": "블라블라블라",
+    "explain": "팀 빌딩 플랫폼 입니다",
     "img" : [
-        이미지, 이미지 ...
+        이미지, 이미지 ... 배열
     ]
 }
 ```
@@ -103,7 +133,13 @@ Content-Type: application/json
 }
 ```
 
+#### token 없을 때
 
+```json
+{
+    message: "access denied"
+}
+```
 
 ## 프로젝트 삭제
 
@@ -115,12 +151,6 @@ Content-Type: application/json
 
 ```
 Content-Type: application/json
-```
-
-### 요청 바디
-
-```json
-
 ```
 
 ### 응답 바디
@@ -141,4 +171,10 @@ Content-Type: application/json
 }
 ```
 
+#### token 없을 때
 
+```json
+{
+    message: "access denied"
+}
+```
