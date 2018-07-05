@@ -9,7 +9,7 @@
 ```json
 {
     "Content-Type": "application/json"
-    "authorization" : "token"
+    "authorization": "token"
 }
 ```
 
