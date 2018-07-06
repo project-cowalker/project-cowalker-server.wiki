@@ -51,7 +51,8 @@ authorization : 로그인 토큰 값
 
 ```
 {
-    "message": "success"
+    "message": "success",
+    "project_idx": "5b3f26faa989031a3ef84e37"
 }
 ```
 
