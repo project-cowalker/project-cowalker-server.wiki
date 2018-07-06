@@ -32,12 +32,4 @@
 }
 ```
 
-#### 조회 실패 ( DB에 없는 recruit_idx를 줄 경우)
-
-```json
-{
-    "message" : "Bad Request"
-}
-```
-
 #### 
