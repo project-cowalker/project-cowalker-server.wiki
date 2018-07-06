@@ -8,4 +8,4 @@ baseurl : bghgu.tk:3000/api/
  - [`/project/*` - 프로젝트 생성, 수정, 삭제](project)
  - [`/recruit/*` - 팀원 모집 생성](recruit)
  - [`/apply/*` - 지원서 작성, 지원서 리스트 조회, 지원서 세부 조회](apply)
-
+ - [`/message/*` - 쪽지 보내기, 쪽지 대화 리스트 조회, 쪽지 대화 내용 조회](message)
