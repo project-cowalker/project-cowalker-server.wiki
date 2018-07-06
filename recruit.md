@@ -26,7 +26,7 @@ authorization : token
     "career":"요구 경력 및 경험",
     "preference":"우대사항",
     "comment" : "코멘트",
-    "question" : ["질문1","질문2","질문3"]
+    "question_list" : ["질문1","질문2","질문3"]
 }
 ```
 ```json
