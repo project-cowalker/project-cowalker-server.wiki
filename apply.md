@@ -23,13 +23,13 @@ authorization : 로그인 토큰 값
     "portfolio_url" : "포트폴리오 주소 혹은 포트폴리오 업로드",
     "phone" : "연락처",
     "recruit_idx" : "모집 공고 id",
+    "project_idx" : "프로젝트 id",
+    "position" : "모집 역할",
     "answers" : ["1번째 질문의 대답", "2번째 질문의 대답"]
 }
 ```
 
 ### 요청 바디 예시
-
-* 안드로이드,웹은 portfolio_url에 파일 첨부, ios는 포트폴리오 링크
 
 ```json
 {
@@ -37,6 +37,8 @@ authorization : 로그인 토큰 값
     "portfolio_url" : "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
     "phone" : "010-1234-5678",
     "recruit_idx" : "11",
+    "project_idx" : "5b3f3f28a989031a3ef84e3c",
+    "position" : "PM",
     "answers" : ["잘 할 수 있습니다.", "뽑아주세요."]
 }
 ```
@@ -198,6 +200,8 @@ join : 참여 여부 (수락 : 1, 거절 : 2 | default : 0)
         "portfolio_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
         "phone" : "010-1234-5678",
         "recruit_idx": "11",
+   		"project_idx" : "프로젝트 id",
+    	"position" : "모집 역할",
         "applicant_idx": "45",
         "recruit_at": "2018-07-04T20:16:29.877Z",
         "answers": ["잘 할 수 있습니다.", "뽑아주세요."]
