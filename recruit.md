@@ -13,6 +13,7 @@ authorization : token
 ### 요청 바디
 ```json
 {
+    "project_idx" : "5b3dd21e7172d402215033d0",
     "position" : "PM",
     "start_date" : "2018-07-03",
     "end_date" : "2018-07-20",
