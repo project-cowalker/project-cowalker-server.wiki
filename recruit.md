@@ -4,7 +4,7 @@
 
 메소드 | 경로 | 짧은 설명
 --- | --- | ---
-POST | /recruit | 팀원 모집 
+POST | /project/recruit | 팀원 모집 
 
 ### 요청 헤더
 ~~~
