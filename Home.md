@@ -10,3 +10,4 @@ baseurl : bghgu.tk:3000/api/
  - [`/apply/*` - 지원서 작성, 지원서 리스트 조회, 지원서 세부 조회](apply)
  - [`/message/*` - 쪽지 보내기, 쪽지 대화 리스트 조회, 쪽지 대화 내용 조회](message)
  - [`/question/*` - 추가 질문 조회](question)
+ - [`/search/*` - 탐색 & 검색](search)
