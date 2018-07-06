@@ -11,3 +11,4 @@ baseurl : bghgu.tk:3000/api/
  - [`/message/*` - 쪽지 보내기, 쪽지 대화 리스트 조회, 쪽지 대화 내용 조회](message)
  - [`/question/*` - 추가 질문 조회](question)
  - [`/search/*` - 탐색 & 검색](search)
+ - [`/mypage/*` - 마이페이지](mypage)
