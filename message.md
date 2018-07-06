@@ -149,42 +149,4 @@ Authorization : 토큰값
     "message": "access denied"
 }
 ```
-## 상대방과 주고 받은 쪽지 삭제
-
-메소드  | 경로      | 짧은 설명
----- | ------- | ---------
-DELETE | /message/{from_idx} | 상대방과 주고 받은 쪽지 삭제 
-
-### 요청 헤더
-
-```
-Content-Type : application/json
-Authorization : 토큰값
-```
-
-### 응답 바디
-
-#### 세부 컬렉션 삭제 성공
-
-```json
-{
-    "message": "delete message success"
-}
-```
-
-#### 세부 컬렉션 삭제 실패
-
-```json
-{
-    "message": "delete message fail"
-}
-```
-
-#### 토큰 검증 실패
-
-```json
-{
-    "message": "access denied"
-}
-```
 
