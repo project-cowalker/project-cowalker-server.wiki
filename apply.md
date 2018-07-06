@@ -19,11 +19,11 @@ authorization : 로그인 토큰 값
 
 ```json
 {
-	"introduce" : "소개",
-	"portfolio_url" : "포트폴리오 주소 혹은 포트폴리오 업로드",
+    "introduce" : "소개",
+    "portfolio_url" : "포트폴리오 주소 혹은 포트폴리오 업로드",
     "phone" : "연락처",
-	"recruit_idx" : "모집 공고 id",
-	"answers" : ["1번째 질문의 대답", "2번째 질문의 대답"]
+    "recruit_idx" : "모집 공고 id",
+    "answers" : ["1번째 질문의 대답", "2번째 질문의 대답"]
 }
 ```
 
@@ -33,11 +33,11 @@ authorization : 로그인 토큰 값
 
 ```json
 {
-	"introduce" : "안녕하세요.저는 문지현입니다.",
-	"portfolio_url" : "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
+    "introduce" : "안녕하세요.저는 문지현입니다.",
+    "portfolio_url" : "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
     "phone" : "010-1234-5678",
-	"recruit_idx" : "11",
-	"answers" : ["잘 할 수 있습니다.", "뽑아주세요."]
+    "recruit_idx" : "11",
+    "answers" : ["잘 할 수 있습니다.", "뽑아주세요."]
 }
 ```
 
