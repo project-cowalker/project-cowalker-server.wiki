@@ -26,7 +26,7 @@ Authorization : 토큰값
 
 ```json
 {
-    "message": 'send message success'
+    "message": "send message success"
 }
 ```
 
