@@ -12,3 +12,4 @@ baseurl : bghgu.tk:3000/api/
  - [`/question/*` - 추가 질문 조회](question)
  - [`/search/*` - 탐색 & 검색](search)
  - [`/mypage/*` - 마이페이지](mypage)
+ - [`/home/*` - 홈피드](Home)
