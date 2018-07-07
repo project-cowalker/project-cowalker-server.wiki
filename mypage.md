@@ -8,7 +8,6 @@ GET | /mypage | 나의 마이페이지 보기
 ### 요청 헤더
 
 ```
-Content-Type : application/json
 Authorization : 토큰값
 ```
 
@@ -18,17 +17,23 @@ Authorization : 토큰값
 
 ```json
 {
-     "profile_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
-    "background_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
-    "email": "maetel.kyuhee@gmail.com",
-    "name": "임규",
-    "point": 0,
-    "position": "서울",
-    "introduce": "안녕하세요, 규희입니다",
-    "portfolio_url": "Limkyuhee",
-    "aim": "공모전참여",
-    "department": "콘텐츠",
-    "area": "서울"
+    "message": "success",
+    "data": [
+        {
+            "profile_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
+            "background_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
+            "user_email": "",
+            "name": "임규",
+            "point": 0,
+            "position": "서울",
+            "introduce": "안녕하세요, 규희입니다",
+            "portfolio_url": "www.swu.ac.kr",
+            "aim": null,
+            "department": null,
+            "area": null,
+            "email": "maetel.kyuhee@gmail.com"
+        }
+    ]
 }
 ```
 
@@ -53,7 +58,6 @@ Authorization : 토큰값
 ### 요청 헤더
 
 ```
-Content-Type : application/json
 Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 상태 둘다 가능!!)
 ```
 
@@ -72,18 +76,24 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
 
 ```json
 {
-    "profile_url": null,
-    "background_url": null,
-    "email": "1",
-    "name": "테스트",
-    "point": 0,
-    "position": null,
-    "introduce": null,
-    "portfolio_url": null,
-    "aim": null,
-    "department": null,
-    "area": null,
-    "user_status": "다른 사람의 페이지"
+    "message": "success",
+    "data": [
+        {
+            "profile_url": null,
+            "background_url": null,
+            "user_email": "",
+            "name": "김가영",
+            "point": 0,
+            "position": null,
+            "introduce": null,
+            "portfolio_url": null,
+            "aim": null,
+            "department": null,
+            "area": null,
+            "email": "rkdud410@gmail.com"
+        }
+    ],
+    "user_status": "타인의 페이지"
 }
 ```
 
@@ -91,19 +101,25 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
 
 ```json
 {
-    "profile_url": null,
-    "background_url": null,
-    "email": "1",
-    "name": "테스트",
-    "point": 0,
-    "position": null,
-    "introduce": null,
-    "portfolio_url": null,
-    "aim": null,
-    "department": null,
-    "area": null,
+    "message": "success",
+    "data": [
+        {
+            "profile_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
+            "background_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
+            "user_email": "",
+            "name": "임규",
+            "point": 0,
+            "position": "서울",
+            "introduce": "안녕하세요, 규희입니다",
+            "portfolio_url": "www.swu.ac.kr",
+            "aim": null,
+            "department": null,
+            "area": null,
+            "email": "maetel.kyuhee@gmail.com"
+        }
+    ],
     "user_status": "나의 페이지"
-} 
+}
 ```
 
 ## 실패시
@@ -175,6 +191,8 @@ Authorization : 토큰값
 }
 ```
 
+
+
 ## 내가 개설한 프로젝트들 읽어오기
 
 | 메소드 | 경로          | 짧은 설명                            |
@@ -241,5 +259,6 @@ Authorization : 토큰값
     "message": "access denied"
 }
 ```
+
 
 
