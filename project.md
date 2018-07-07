@@ -9,7 +9,6 @@
 ### 요청 헤더
 
 ```
-Content-Type: application/x-www-form-urlencoded
 authorization : token
 ```
 
@@ -35,7 +34,8 @@ authorization : token
 
 ```json
 {
-    "message": "success"
+    "message": "success",
+    "project_idx": "5b406d3fb23c9e375498f2dd"
 }
 ```
 
@@ -44,6 +44,13 @@ authorization : token
 ```json
 {
     "message": "fail"
+}
+```
+#### 이미지 업로드 안했을 때
+
+```json
+{
+    "message": "please upload image"
 }
 ```
 
