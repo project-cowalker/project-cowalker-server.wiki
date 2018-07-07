@@ -17,15 +17,20 @@ authorization : 로그인 토큰 값
 
 
 ```json
-{
-    "introduce" : "소개",
-    "portfolio_url" : "포트폴리오 주소",
-    "phone" : "연락처",
-    "recruit_idx" : "모집 공고 id",
-    "project_idx" : "프로젝트 id",
-    "position" : "모집 역할",
-    "answers" : ["1번째 질문의 대답", "2번째 질문의 대답"]
-}
+[
+    {
+        "_id": {
+            "project_idx": "5b3dec370779354ffc9fc5a5",
+            "join": 0
+        }
+    },
+    {
+        "_id": {
+            "project_idx": "5b3f3f28a989031a3ef84e3c",
+            "join": 0
+        }
+    }
+]
 ```
 
 ### 요청 바디 예시
