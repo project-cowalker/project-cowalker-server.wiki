@@ -120,7 +120,7 @@ authorization : 로그인 토큰 값
     "message": "access denied"
 }
 ```
-
+***
 ## 지원서 조회(개설자)
 
 | 메소드 | 경로                       | 짧은 설명                    |
@@ -183,6 +183,8 @@ join : 참여 여부 (수락 : 1, 거절 : 2 | default : 0)
     "message": "fail (no rights)"
 }
 ```
+
+***
 
 ## 참여 수락, 거절(개설자)
 
