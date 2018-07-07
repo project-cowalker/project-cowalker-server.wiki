@@ -15,12 +15,10 @@ authorization : 로그인 토큰 값
 
 ### 요청 바디
 
-* 안드로이드,웹은 portfolio_url에 파일 첨부, ios는 포트폴리오 링크
-
 ```json
 {
     "introduce" : "소개",
-    "portfolio_url" : "포트폴리오 주소 혹은 포트폴리오 업로드",
+    "portfolio_url" : "포트폴리오 주소",
     "phone" : "연락처",
     "recruit_idx" : "모집 공고 id",
     "project_idx" : "프로젝트 id",
