@@ -15,12 +15,11 @@ authorization : 로그인 토큰 값
 
 ### 요청 바디
 
-* 안드로이드,웹은 portfolio_url에 파일 첨부, ios는 포트폴리오 링크
 
 ```json
 {
     "introduce" : "소개",
-    "portfolio_url" : "포트폴리오 주소 혹은 포트폴리오 업로드",
+    "portfolio_url" : "포트폴리오 주소",
     "phone" : "연락처",
     "recruit_idx" : "모집 공고 id",
     "project_idx" : "프로젝트 id",
@@ -73,7 +72,7 @@ authorization : 로그인 토큰 값
 
 | 메소드 | 경로                       | 짧은 설명                    |
 | ------ | -------------------------- | ---------------------------- |
-| GET    | /:apply_idx/:applicant_idx | 참여자의 지원서 조회(개설자) |
+| GET    | /apply/:apply_idx/:applicant_idx | 참여자의 지원서 조회(개설자) |
 
 ### 요청 헤더
 
@@ -135,7 +134,7 @@ applicant_idx : 지원자 idx
 
 | 메소드 | 경로                                  | 짧은 설명                                   |
 | ------ | ------------------------------------- | ------------------------------------------- |
-| GET    | /:apply_idx/:applicant_idx/join/:join | 참여 요청에 대한 개설자의 참여 수락 or 거절 |
+| GET    | /apply/:apply_idx/:applicant_idx/join/:join | 참여 요청에 대한 개설자의 참여 수락 or 거절 |
 
 ### 요청 헤더
 
