@@ -23,10 +23,8 @@ Content-Type : application/json
     "message": "success",
     "result": [
         {
-            "img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530898490364.jpg"
-            ],
-            "_id": "5b3fa83ce978b360d962ebc2",
+            "img_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530898490364.jpg"
+            "project_idx": "5b3fa83ce978b360d962ebc2",
             "title": "did",
             "summary": "did",
             "area": "서울",
