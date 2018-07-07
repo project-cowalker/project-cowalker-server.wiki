@@ -34,8 +34,7 @@ authorization : token
 
 ```json
 {
-    "message": "success",
-    "project_idx": "5b406d3fb23c9e375498f2dd"
+    "message": "success"
 }
 ```
 
@@ -44,13 +43,6 @@ authorization : token
 ```json
 {
     "message": "fail"
-}
-```
-#### 이미지 업로드 안했을 때
-
-```json
-{
-    "message": "please upload image"
 }
 ```
 
@@ -179,16 +171,18 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
     "message": "success",
     "result": [
         {
-            "title": "ㅇㄹㄹㄹㄹ",
-            "summary": "1234testㅇㅇ",
+            "title": "다같이 놀자",
+            "summary": "놀자",
             "area": "서울",
-            "department": "안녕",
-            "aim": "히히",
-            "explain": "test",
-            "create_at": "2018-07-05T10:00:23.570Z",
+            "department": "블록체인",
+            "aim": "목적",
+            "explain": "누가 더 잘노나",
+            "create_at": "2018-07-07T17:12:41.996Z",
             "img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530784823415.png"
-            ]
+                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530983561891.png"
+            ],
+            "project_user_name": "1",
+            "project_user_profile_url": null
         }
     ],
     "user": "개설자"
@@ -219,14 +213,18 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
     "message": "success",
     "result": [
         {
-            "title": "정구일정구일",
-            "summary": "제발 돌아가자~~",
-            "area": "인천",
-            "department": "블록체인",
-            "aim": "공모전 참여",
-            "explain": "Lorem ipsum dolor sit er elit lamet,",
-            "create_at": "2018-07-06T21:45:01.297Z",
-            "img_url": []
+            "title": "가영이와 소연이가 함께하는 웹개발",
+            "summary": "웹개발 함께해요~~!!",
+            "area": "서울",
+            "department": "컨텐츠",
+            "aim": "창업",
+            "explain": "가영이와 소연이와 함께해요~~!",
+            "create_at": "2018-07-07T09:07:30.197Z",
+            "img_url": [
+                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530954447799.jpg"
+            ],
+            "project_user_name": "김가영",
+            "project_user_profile_url": null
         }
     ],
     "user": "참여하기"
