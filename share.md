@@ -13,8 +13,8 @@ authorization : 로그인 토큰 값
 
 ### 요청 바디
 
-* 1) **모집 공고**를 공유하는 경우에는 recruit_idx만, 
-* 2) **프로젝트**를 공유하는 경우에는 project_idx만 전달
+* **모집 공고**를 공유하는 경우에는 recruit_idx만, 
+* **프로젝트**를 공유하는 경우에는 project_idx만 전달
 
 ```json
 {
