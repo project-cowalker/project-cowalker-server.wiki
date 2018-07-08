@@ -21,7 +21,6 @@ authorization : token
 ```json
 {
     "message": "success",
-    "btnResult": "참여하기",
     "result": [
         {
             "start_date": "2018-07-03T00:00:00.000Z",
@@ -37,7 +36,8 @@ authorization : token
             "preference": "노원 주민 우대",
             "comment": "서버 잘하시는 분!! 찾아요!!"
         }
-    ]
+    ],
+   "btnResult": "참여하기",
 }
 ```
 
