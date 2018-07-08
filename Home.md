@@ -14,4 +14,5 @@ baseurl : bghgu.tk:3000/api/
  - [`/mypage/*` - 마이페이지 세부 정보 조회, 수정, 내가 개설한 프로젝트 조회](mypage)
  - [`/home/*` - 홈피드](homefeed)
  - [`/alarm/*` - 알람](alarm)
+ - [`/recommend/*` - 추천](recommend)
  - [`/share/*` - 공유](share)
