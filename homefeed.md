@@ -8,7 +8,7 @@ GET | /home | 홈 피드
 ### 요청 헤더
 
 ```
-Content-Type : application/json
+Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 상태)
 ```
 
 ### 응답 바디
