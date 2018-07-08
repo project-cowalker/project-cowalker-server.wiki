@@ -1,8 +1,8 @@
-## 내가 지원(or 참여)한 프로젝트 조회
+## 내가 지원한 프로젝트 조회
 
 | 메소드 | 경로   | 짧은 설명                             |
 | ------ | ------ | ------------------------------------- |
-| GET    | /apply | 지원한 프로젝트, 참여한 프로젝트 조회 |
+| GET    | /apply/apply_project | 지원한 프로젝트 조회 |
 
 ### 요청 헤더
 
@@ -16,16 +16,18 @@ authorization : 로그인 토큰 값
 ```json
 [
     {
-        "_id": {
-            "project_idx": "5b3dec370779354ffc9fc5a5",
-            "join": 0
-        }
-    },
-    {
-        "_id": {
-            "project_idx": "5b3f3f28a989031a3ef84e3c",
-            "join": 0
-        }
+        "img_url": [
+            "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530871591745.jpg"
+        ],
+        "_id": "5b3f3f28a989031a3ef84e3c",
+        "title": "dd",
+        "summary": "dd",
+        "area": "강원도",
+        "department": "컨텐츠",
+        "aim": "사이드 프로젝트",
+        "explain": "ss",
+        "user_idx": 3,
+        "create_at": "2018-07-06T10:06:32.218Z"
     }
 ]
 ```
