@@ -31,7 +31,8 @@ authorization : token
     "ability" : "필요 역량과 기술 (수정)",
     "career":"요구 경력 및 경험 (수정)",
     "preference":"우대사항 (수정)",
-    "comment" : "코멘트 (수정)"
+    "comment" : "코멘트 (수정)",
+    "question_list" : ["질문1", "질문2", "질문3"]
 }
 ```
 
