@@ -1,5 +1,5 @@
 - [`1. 지원서 작성`](apply_create)
 - [`2. 지원서 조회 - 개설자`](apply_list)
-- [`3. 참여 수락 or 거절`](apply_participate)
+- [`3. 참여 수락 or 거절`](project_participate)
 - [`3. 참여 및 지원한 프로젝트 조회`](apply_project)
 - [`4. 추천 및 공유 링크를 통한 지원서 작성`](apply_create_recommend)
