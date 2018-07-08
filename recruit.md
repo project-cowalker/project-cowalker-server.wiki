@@ -142,7 +142,7 @@ authorization : token
             "activity": "활동 기간입니다",
             "reward": "보상수정",
             "area": "위치",
-            "필요역량" : "수정본",
+            "ability" : "수정본",
             "career": "경력수",
             "preference": "노원 주민 우대",
             "comment": "서버 잘하시는 분!! 찾아요!! "
