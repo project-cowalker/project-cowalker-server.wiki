@@ -139,7 +139,6 @@ PUT | /mypage | 나의 마이페이지 수정하기
 ### 요청 헤더
 
 ```
-Content-Type : application/json
 Authorization : 토큰값
 ```
 
@@ -158,7 +157,6 @@ Authorization : 토큰값
     "name": "임규",
     "position": "개발자",
     "introduce": "안녕하세요, 규희입니다",
-    "introduce_detail": "안녕하세요, 규희입니다",
     "portfolio_url": "Limkyuhee",
     "aim": "공모전참여",
     "department": "콘텐츠",
