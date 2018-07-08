@@ -14,7 +14,8 @@ authorization : 로그인 토큰 값
 #### 조회 성공
 
 ```json
-[
+message:"success",
+result : [
     {
         "img_url": [
             "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530871591745.jpg"
@@ -64,7 +65,8 @@ authorization : 로그인 토큰 값
 #### 조회 성공
 
 ```json
-[
+message : "success",
+result : [
     {
         "img_url": [
             "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530871591745.jpg"
