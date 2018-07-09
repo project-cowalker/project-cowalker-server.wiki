@@ -75,12 +75,12 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE
 
 메소드  | 경로      | 짧은 설명
 ---- | ------- | ---------
-PUT | /intro/{intro_idx} | 내 소개 페이지 수정 
+PUT | /intro | 내 소개 페이지 수정 
 
 ### 요청 헤더
 
 ```
-Content-Type : application/json
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxMTQsImlhdCI6MTUzMTE0MjM5NywiZXhwIjoxNTMzNzM0Mzk3fQ.6O5HTgdHMDTr6QPIJIDtZpzctplmGeMqFrLZbbWc8R4
 ```
 
 ### 요청 바디
