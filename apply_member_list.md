@@ -38,6 +38,14 @@ recruit_idx : 모집 공고 고유 idx
 }
 ```
 
+#### 권한 없을 때
+
+```json
+{
+    "message": "fail (no rights)"
+}
+```
+
 #### token 없을 때
 
 ```json
