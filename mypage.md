@@ -152,9 +152,6 @@ Authorization : 토큰값
 
 ```json
 {
-    "profile_img": "사진 업로드(없어도 됨)",
-    "background_img": "사진 업로드(없어도 됨)",
-    "name": "임규",
     "position": "개발자",
     "introduce": "안녕하세요, 규희입니다",
     "portfolio_url": "Limkyuhee",
