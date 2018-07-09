@@ -150,6 +150,7 @@ authorization : 로그인 토큰 값
 {
     "message": "recommender and recommendee are same"
 }
+```
 #### token 없을 때
 
 ```json
