@@ -70,53 +70,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE
 }
 ```
 
-## 내 소개 페이지 작성
-
-메소드  | 경로   | 짧은 설명
----- | ---- | --------------
-POST | /intro | 내 소개 페이지 작성 
-
-### 요청 헤더
-
-```
-Content-Type : application/json
-Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE1MzEwOTk2NDcsImV4cCI6MTUzMzY5MTY0N30.oElkCl0nyKBIUBKP9ZsZjCETymmHiVCp7h90cX2syM0
-```
-
-### 요청 바디
-
-```json
-{
-    "contents" : "안녕하세요... 자기소개 문구....",
-    "img" : ["이미지", "이미지"]
-}
-```
-
-### 응답 바디
-
-#### 자기소개 저장 성공
-
-```json
-{
-    "message": "save myIntro success"
-}
-```
-
-#### 자기소개 저장 실패
-
-```json
-{
-    "message": "save myIntro fail"
-}
-```
-
-#### 토큰 검증 실패
-
-```json
-{
-    "message": "access denied"
-}
-```
 
 ## 내 소개 페이지 수정
 
