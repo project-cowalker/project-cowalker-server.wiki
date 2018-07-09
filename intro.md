@@ -20,27 +20,10 @@ Content-Type : application/json
     "message": "success",
     "result": [
         {
-            "intro_idx": "5b42bac4d3f1380bd409e007(자기소개 항목 고유 번호)",
-            "intro_contents": "내 자기소개 내용",
+            "intro_idx": "5b42bac4d3f1380bd409e007",
+            "intro_contents": "자기소개.....",
             "intro_img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099844108.png",
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099844124.docx"
-            ]
-        },
-        {
-            "intro_idx": "5b42bacf7d9e7437cc71ef05",
-            "intro_contents": "asdasdasdasdasdasdasd",
-            "intro_img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099855244.png",
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099855248.docx"
-            ]
-        },
-        {
-            "intro_idx": "5b42bad47d9e7437cc71ef06",
-            "intro_contents": "asdasdasdasdasdasdasd",
-            "intro_img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099860742.png",
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099860744.docx"
+                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531101471902.md"
             ]
         }
     ]
@@ -69,27 +52,10 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE
     "message": "success",
     "result": [
         {
-            "intro_idx": "5b42bac4d3f1380bd409e007(자기소개 항목 고유 번호)",
-            "intro_contents": "내 자기소개 내용",
+            "intro_idx": "5b42bac4d3f1380bd409e007",
+            "intro_contents": "자기소개.....",
             "intro_img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099844108.png",
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099844124.docx"
-            ]
-        },
-        {
-            "intro_idx": "5b42bacf7d9e7437cc71ef05",
-            "intro_contents": "asdasdasdasdasdasdasd",
-            "intro_img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099855244.png",
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099855248.docx"
-            ]
-        },
-        {
-            "intro_idx": "5b42bad47d9e7437cc71ef06",
-            "intro_contents": "asdasdasdasdasdasdasd",
-            "intro_img_url": [
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099860742.png",
-                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531099860744.docx"
+                "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531101471902.md"
             ]
         }
     ]
