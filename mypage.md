@@ -20,6 +20,9 @@ Authorization : 토큰값
     "message": "success",
     "data": [
         {
+            "profile_url": "프로필 사진",
+            "background_url": "배경사진",
+            "name": "이름",
             "position": "직책",
             "point": 0,
             "introduce": "자기소개",
