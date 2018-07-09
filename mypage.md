@@ -24,8 +24,8 @@ Authorization : 토큰값
             "background_url": "배경사진",
             "name": "이름",
             "position": "직책",
-            "point": 0,
             "introduce": "자기소개",
+            "introduce_detail": "자기소개 더보기",
             "portfolio_url": "이메일 혹은 포트폴리오 url 등 사용자가 등록하고 싶은 주소",
             "aim": "목적",
             "department": "분야",
@@ -42,10 +42,6 @@ Authorization : 토큰값
     "message": "access denied"
 }
 ```
-
-
-
-------
 
 ## 타인의 마이페이지 보기
 
@@ -81,8 +77,8 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
             "background_url": "배경사진",
             "name": "이름",
             "position": "직책",
-            "point": 0,
             "introduce": "자기소개",
+            "introduce_detail": "자기소개 더보기",
             "portfolio_url": "이메일 혹은 포트폴리오 url 등 사용자가 등록하고 싶은 주소",
             "aim": "목적",
             "department": "분야",
@@ -104,8 +100,8 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
             "background_url": "배경사진",
             "name": "이름",
             "position": "직책",
-            "point": 0,
             "introduce": "자기소개",
+            "introduce_detail": "자기소개 더보기",
             "portfolio_url": "이메일 혹은 포트폴리오 url 등 사용자가 등록하고 싶은 주소",
             "aim": "목적",
             "department": "분야",
@@ -126,10 +122,6 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
 }
 ```
 
-
-
-------
-
 ## 마이페이지 수정하기
 
 메소드  | 경로      | 짧은 설명
@@ -139,6 +131,7 @@ PUT | /mypage | 나의 마이페이지 수정하기
 ### 요청 헤더
 
 ```
+Content-Type : application/json
 Authorization : 토큰값
 ```
 
@@ -152,8 +145,12 @@ Authorization : 토큰값
 
 ```json
 {
-    "position": "개발자",
+    "profile_img": "사진 업로드(없어도 됨)",
+    "background_img": "사진 업로드(없어도 됨)",
+    "name": "임규",
+    "position": "서울",
     "introduce": "안녕하세요, 규희입니다",
+    "introduce_detail": "안녕하세요, 규희입니다",
     "portfolio_url": "Limkyuhee",
     "aim": "공모전참여",
     "department": "콘텐츠",
@@ -178,8 +175,6 @@ Authorization : 토큰값
     "message": "access denied"
 }
 ```
-
-
 
 ## 내가 개설한 프로젝트들 읽어오기
 
@@ -248,5 +243,61 @@ Authorization : 토큰값
 }
 ```
 
+## 프로필 사진 업데이트
 
+| 메소드 | 경로          | 짧은 설명                            |
+| ------ | ------------- | ------------------------------------ |
+| GET    | /mypage/photo | 마이페이지 프로필 사진 업데이트 |
 
+### 요청 헤더
+
+```
+Authorization : 토큰값
+```
+
+### 요청 바디
+
+* 프로필 사진 값을 파라미터로 보내면 프로필 사진 업데이트
+* 배경 사진 값을 파라미터로 보내면 배경 사진 업데이트
+
+#### 프로필 사진 업데이트
+
+```json
+{
+    "profile_img" : "프로필 사진 업데이트"
+}
+```
+
+#### 프로필 배경 사진 업데이트
+
+```json
+{
+    "background_img" : "배경 사진 업데이트"
+}
+```
+
+### 응답 바디
+
+#### 개설한 프로젝트 리스트 가져오기 성공
+
+```json
+{
+    "message" : "update success"
+}
+```
+
+#### 성공 (내가 개설한 프로젝트가 없을 때)
+
+```json
+{
+    "message": "fail"
+}
+```
+
+#### 토큰값이 유효하지 않을 때
+
+```json
+{
+    "message": "access denied"
+}
+```
