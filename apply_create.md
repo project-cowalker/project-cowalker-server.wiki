@@ -145,7 +145,11 @@ authorization : 로그인 토큰 값
     "message": "database failure"
 }
 ```
-
+#### 추천한 사람과 추천받은 사람이 같을 때
+```json
+{
+    "message": "recommender and recommendee are same"
+}
 #### token 없을 때
 
 ```json
