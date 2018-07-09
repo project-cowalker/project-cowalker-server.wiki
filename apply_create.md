@@ -13,14 +13,6 @@ Content-Type: application/json
 authorization : 로그인 토큰 값
 ```
 
-### 요청 쿼리 (추천 or 공유하는 경우만) 
-
-```
-recommend_idx : 추천 고유 idx
-project_idx : 프로젝트 고유 idx (프로젝트를 추천하는 경우)
-recruit_idx : 모집 고유 idx (모집 공고를 추천하는 경우)
-```
-
 ### 요청 바디
 
 ```json
