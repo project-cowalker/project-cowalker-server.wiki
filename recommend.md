@@ -85,21 +85,24 @@ recommend_idx : "추천 고유 idx"
 
 ### 응답 바디
 
-#### 성공
+#### 조회 성공
 
 ```json
-[
-    {
-        "recommend_idx": 8,
-        "recommender_idx": 45,
-        "reason": "귀여우니까",
-        "project_idx": null,
-        "recruit_idx": "5b3fbf86ec2db7763198a254"
-    }
-]
+{
+    "message": "success",
+    "result": [
+        {
+            "recommend_idx": 8,
+            "recommender_idx": 45,
+            "reason": "귀여우니까",
+            "project_idx": null,
+            "recruit_idx": "5b3fbf86ec2db7763198a254"
+        }
+    ]
+}
 ```
 
-#### 실패
+#### 조회 실패
 
 ```json
 {
