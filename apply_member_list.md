@@ -20,11 +20,14 @@ recruit_idx : 모집 공고 고유 idx
 #### 조회 성공
 
 ```json
-[
-    {
-        "applicant_idx": "34"
-    }
-]
+{
+    "message": "success",
+    "result": [
+        {
+            "applicant_idx": "75"
+        }
+    ]
+}
 ```
 
 #### 조회 실패
