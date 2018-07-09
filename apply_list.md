@@ -23,18 +23,24 @@ join : 참여 여부 (수락 : 1, 거절 : 2 | default : 0)
 
 
 ```json
-    {
-        "apply_idx": "5b3d2b1de440364e0ec136a9",
-        "introduce": "안녕하세요.저는 문지현입니다.",
-        "portfolio_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
-        "phone" : "010-1234-5678",
-        "recruit_idx": "11",
-   		"project_idx" : "5b3dd5c269b1852898584835",
-    	"position" : "PM",
-        "applicant_idx": "45",
-        "recruit_at": "2018-07-04T20:16:29.877Z",
-        "answers": ["잘 할 수 있습니다.", "뽑아주세요."]
-    }
+{
+    "message": "success",
+    "result": [
+        {
+            "apply_idx": "5b41e485d1ed8e0f8c42071a",
+            "introduce": "안녕하세요.저는 봉구봉구입니다.",
+            "portfolio_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530643487481.txt",
+            "phone": "010-4079-4493",
+            "recruit_idx": "5b3ded48513a465fc039e68b",
+            "applicant_idx": "45",
+            "recruit_at": "2018-07-08T10:16:37.062Z",
+            "answers": [
+                "잘 할 수 있습니다.",
+                "뽑아주세요."
+            ]
+        }
+    ]
+}
 ```
 
 #### 조회 실패
