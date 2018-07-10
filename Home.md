@@ -13,7 +13,7 @@ baseurl : bghgu.tk:3000/api/
  - [`/search/*` - 탐색 & 검색](search)
  - [`/mypage/*` - 마이페이지 세부 정보 조회, 수정, 내가 개설한 프로젝트 조회](mypage)
  - [`/home/*` - 홈피드](homefeed)
- - [`/alarm/*` - 알람(작업중)](alarm)
+ - [`/alarm/*` - 내 알람메시지 조회)](alarm)
  - [`/recommend/*` - 추천서 작성, 추천서 가져오기](recommend)
  - [`/share/*` - 공유하기](share)
  - [`/intro/*` - 내 소개 조회, 내 소개 수정, 내 소개 작성, 내 소개 삭제](intro)
