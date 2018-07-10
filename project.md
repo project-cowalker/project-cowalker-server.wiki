@@ -18,9 +18,9 @@ authorization : token
 {
     "title": "같이 블라블라",
     "summary": "저는 블라블라",
-	"area" : "301",
-	"department" : "201",
-	"aim" : "101",
+    "area" : "301",
+    "department" : "201",
+    "aim" : "101",
     "explain": "블라블라블라",
     "img" : [
         이미지, 이미지 ...
@@ -74,9 +74,9 @@ Content-Type: application/json
 {
     "title": "같이 블라블라",
     "summary": "저는 블라블라",
-	"area" : "301",
-	"department" : "201",
-	"aim" : "101",
+    "area" : "301",
+    "department" : "201",
+    "aim" : "101",
     "explain": "블라블라블라",
     "img" : [
         이미지, 이미지 ...
@@ -171,6 +171,7 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
     "message": "success",
     "result": [
         {
+            "uesr_idx" : "사용자 고유 id",
             "title": "다같이 놀자",
             "summary": "놀자",
             "area": "서울",
