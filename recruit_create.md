@@ -11,7 +11,7 @@ authorization : token
 ### 요청 바디
 ```json
 {
-    "project_idx" : "프로젝트 고유 id"
+    "project_idx" : "프로젝트 고유 id",
     "position" : "PM",
     "start_date" : "2018-07-03",
     "end_date" : "2018-07-20",
