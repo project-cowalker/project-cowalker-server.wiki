@@ -67,11 +67,20 @@ Content-Type: application/json
 ~~~
 Content-Type: application/json
 ~~~
-### 요청 바디
+### 요청 바디 (ios, WEB)
 ```json
 {
 	"email" : "bghgu@naver.com",
 	"password" : "1234"
+}
+```
+### 요청 바디 (android)
+
+```json
+{
+	"email" : "bghgu@naver.com",
+	"password" : "1234",
+    "fcm_token" : "fcm토큰값"
 }
 ```
 ### 응답 바디
