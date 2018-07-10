@@ -11,7 +11,7 @@ baseurl : bghgu.tk:3000/api/
  - [`/message/*` - 쪽지 보내기, 쪽지 대화 리스트 조회, 쪽지 대화 내용 조회](message)
  - [`/question/*` - 추가 질문 조회](question)
  - [`/search/*` - 탐색 & 검색](search)
- - [`/mypage/*` - 마이페이지 세부 정보 조회, 수정, 내가 개설한 프로젝트 조회](mypage)
+ - [`/mypage/*` - 마이페이지 세부 정보 조회, 수정, 개설한 프로젝트 조회(나 또는 타인)](mypage)
  - [`/home/*` - 홈피드](homefeed)
  - [`/alarm/*` - 내 알람메시지 조회)](alarm)
  - [`/recommend/*` - 추천서 작성, 추천서 가져오기](recommend)
