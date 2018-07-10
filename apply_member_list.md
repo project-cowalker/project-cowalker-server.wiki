@@ -8,7 +8,6 @@
 ### 요청 헤더
 
 ```
-Content-Type: application/json
 authorization : 로그인 토큰 값
 ```
 ### 요청 파라미터
@@ -24,7 +23,22 @@ recruit_idx : 모집 공고 고유 idx
     "message": "success",
     "result": [
         {
-            "applicant_idx": "75"
+            "applicant_idx": "75",
+            "profile_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
+            "user_name": "바뀌었당",
+            "position": "바뀌었당"
+        },
+        {
+            "applicant_idx": "45",
+            "profile_url": null,
+            "user_name": "문대추",
+            "position": null
+        },        
+        {
+            "applicant_idx": "3",
+            "profile_url": null,
+            "user_name": "김가영",
+            "position": null
         }
     ]
 }
