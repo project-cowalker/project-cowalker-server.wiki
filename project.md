@@ -48,7 +48,7 @@ authorization : token
 
 ```json
 {
-    message: "access denied"
+    "message": "access denied"
 }
 ```
 
@@ -94,7 +94,7 @@ Content-Type: application/json
 
 ```json
 {
-    error: 'project not found'
+    "error": "project not found"
 }
 ```
 
@@ -124,7 +124,7 @@ Content-Type: application/json
 
 ```json
 {
-    message : "delete success"
+    "message" : "delete success"
 }
 ```
 
@@ -132,7 +132,7 @@ Content-Type: application/json
 
 ```json
 {
-    error : "Bad Request"
+    "error" : "Bad Request"
 }
 ```
 
