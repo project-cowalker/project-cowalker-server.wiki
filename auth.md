@@ -80,7 +80,7 @@ Content-Type: application/json
 {
 	"email" : "bghgu@naver.com",
 	"password" : "1234",
-    "fcm_token" : "fcm토큰값"
+        "fcm_token" : "fcm토큰값"
 }
 ```
 ### 응답 바디
