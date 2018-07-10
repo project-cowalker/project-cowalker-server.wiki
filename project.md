@@ -22,9 +22,7 @@ authorization : token
     "department" : "201",
     "aim" : "101",
     "explain": "블라블라블라",
-    "img" : [
-        이미지, 이미지 ...
-    ]
+    "img" : ["이미지", "이미지 ..."]
 }
 ```
 
@@ -78,9 +76,7 @@ Content-Type: application/json
     "department" : "201",
     "aim" : "101",
     "explain": "블라블라블라",
-    "img" : [
-        이미지, 이미지 ...
-    ]
+    "img" : ["이미지", "이미지 ..."]
 }
 ```
 
