@@ -22,9 +22,9 @@
 
 [공유](https://github.com/project-cowalker/project-cowalker-server/wiki/share)
 
-[마이페이지](https://github.com/project-cowalker/project-cowalker-server/wiki/mypage)
-
 [내 소개](https://github.com/project-cowalker/project-cowalker-server/wiki/intro)
+
+[마이페이지](https://github.com/project-cowalker/project-cowalker-server/wiki/mypage)
 
 ***
 
