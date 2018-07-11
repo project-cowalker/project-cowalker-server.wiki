@@ -5,3 +5,5 @@
 [지원하기](https://github.com/project-cowalker/project-cowalker-server/wiki/apply)
 
 [마이페이지](https://github.com/project-cowalker/project-cowalker-server/wiki/mypage)
+
+[추천하기](https://github.com/project-cowalker/project-cowalker-server/wiki/recommend)
