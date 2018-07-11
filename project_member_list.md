@@ -28,14 +28,10 @@
     "message": "success",
     "member": [
         {
-            "member_idx": 2,
+            "member_idx": 119,
             "position": "PM",
-            "profile_url": "https://s3.ap-northeast-2.amazonaws.com/project-cowalker/20150325011725_607965_500_508.jpg"
-        },
-        {
-            "member_idx": 3,
-            "position": "서버",
-            "profile_url": null
+            "profile_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1531333948898.png",
+            "name": "샘물"
         }
     ]
 }
