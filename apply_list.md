@@ -16,7 +16,6 @@ authorization : 로그인 토큰 값
 ```
 apply_idx : 지원 고유 idx
 applicant_idx : 지원자 idx 
-join : 참여 여부 (수락 : 1, 거절 : 2 | default : 0)
 ```
 
 #### 조회 성공
