@@ -1,6 +1,6 @@
 [위키 홈](https://github.com/project-cowalker/project-cowalker-server/wiki/home) 
 ***
-[홈피트](https://github.com/project-cowalker/project-cowalker-server/wiki/homefeed)
+[홈피드](https://github.com/project-cowalker/project-cowalker-server/wiki/homefeed)
 
 [프로젝트](https://github.com/project-cowalker/project-cowalker-server/wiki/project) 
 
