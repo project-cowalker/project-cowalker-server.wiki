@@ -1,6 +1,6 @@
-- [`1. 마이페이지`](mypage)
+- [`1. 마이페이지`](mypage_mine)
 
-- [`2. 타인의 마이페이지`](other's_mypage)
+- [`2. 타인의 마이페이지`](mypage_others)
 
 - [`3. 마이페이지 수정`](mypage_update)
 
