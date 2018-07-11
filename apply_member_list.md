@@ -46,7 +46,12 @@ recruit_idx : 모집 공고 고유 idx
     ]
 }
 ```
-
+#### 조회 성공(리스트 없을 때)
+```json
+{
+    "message": "no list"
+}
+```
 #### 조회 실패
 
 ```json
@@ -54,7 +59,6 @@ recruit_idx : 모집 공고 고유 idx
     "message": "database failure"
 }
 ```
-
 #### 권한 없을 때
 
 ```json
