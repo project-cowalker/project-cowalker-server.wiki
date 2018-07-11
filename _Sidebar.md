@@ -3,3 +3,5 @@
 [프로젝트](https://github.com/project-cowalker/project-cowalker-server/wiki/project) 
 
 [지원하기](https://github.com/project-cowalker/project-cowalker-server/wiki/apply)
+
+[마이페이지](https://github.com/project-cowalker/project-cowalker-server/wiki/mypage)
