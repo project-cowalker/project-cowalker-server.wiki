@@ -25,7 +25,8 @@ authorization : 로그인 토큰 값
 
 ```json
 {
-    "project_idx" : "5b3f3f28a989031a3ef84e3c",
+    "project_idx" : "5b4124fe7042192fed3d1ce3",
+    "recruit_idx" : "5b41b0367042192fed3d1ce7"
 }
 ```
 
