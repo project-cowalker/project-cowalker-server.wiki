@@ -1,5 +1,5 @@
 - [`1. 지원서 작성/ 추천, 공유 링크를 통한 지원서 작성`](apply_create)
 - [`2. 지원서 조회 - 개설자`](apply_list)
 - [`3. 참여 수락 or 거절`](project_participate)
-- [`4. 참여 및 지원한 프로젝트 조회`](apply_project)
+- [`4. 참여 및 지원한 프로젝트 조회 - 타인이 참여한 프로젝트 포함`](apply_project)
 - [`5. 지원 멤버 조회 - 개설자`](apply_member_list)
