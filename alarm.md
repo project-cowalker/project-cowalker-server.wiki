@@ -30,3 +30,9 @@ Authorization : 토큰값
     ]
 }
 ```
+#### 알람 리스트가 없을 때
+```json
+{
+    "message": "no alarm list"
+}
+```
