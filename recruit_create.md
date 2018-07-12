@@ -6,6 +6,7 @@ POST | /project/recruit | 팀원 모집
 
 ### 요청 헤더
 ~~~
+Content-Type : application/json
 authorization : token
 ~~~
 ### 요청 바디
