@@ -146,6 +146,13 @@ authorization : 로그인 토큰 값
     "message": "recommender and recommendee are same"
 }
 ```
+#### 요청 쿼리가 들어오지 않았을 때
+```json
+{
+    "message": "please check data"
+}
+```
+
 #### token 없을 때
 
 ```json
