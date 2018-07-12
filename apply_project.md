@@ -7,7 +7,6 @@
 ### 요청 헤더
 
 ```
-Content-Type: application/json
 authorization : 로그인 토큰 값
 ```
 
@@ -60,7 +59,6 @@ authorization : 로그인 토큰 값
 ### 요청 헤더
 
 ```
-Content-Type: application/json
 authorization : 로그인 토큰 값
 ```
 
@@ -112,7 +110,6 @@ authorization : 로그인 토큰 값
 ### 요청 헤더
 
 ```
-Content-Type: application/json
 authorization : 로그인 토큰 값(상관없음)
 ```
 
