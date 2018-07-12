@@ -26,6 +26,7 @@ authorization : 로그인 토큰 값
 ```json
 {
     "project_idx" : "5b3f3f28a989031a3ef84e3c",
+    "recruit_idx" : "",
     "reason" : "이 사람을 추천합니다. 안 데려가시면 후회할 거예요."
 }
 ```
