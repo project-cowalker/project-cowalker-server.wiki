@@ -28,6 +28,7 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
      "message": "success",
     "data": [
         {
+            "user_idx": "유저 idx값",
             "profile_url": "프로필 사진",
             "background_url": "배경사진",
             "name": "이름",
@@ -51,6 +52,7 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
      "message": "success",
     "data": [
         {
+            "user_idx": "유저 idx값",
             "profile_url": "프로필 사진",
             "background_url": "배경사진",
             "name": "이름",
