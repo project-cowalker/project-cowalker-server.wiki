@@ -13,15 +13,7 @@ authorization : 로그인 토큰 값
 
 ### 요청 바디
 
-* 프로젝트 추천하는 경우
-
-```json
-{
-    "project_idx" : "프로젝트 id"
-}
-```
-or
-* 모집 공고를 추천하는 경우
+- 프로젝트를 추천(or 공유)하는 경우 recruit_idx는 빈 문자열("") 보내기
 ```json
 {
     "project_idx" : "프로젝트 id",
