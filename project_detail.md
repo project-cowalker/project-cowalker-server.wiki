@@ -50,7 +50,7 @@ Authorization : (토큰값이 있으면 로그인 한 상태, 없으면 안한 �
 ```
 * user  -> 총 4가지의 value값을 가진다. 
 
- - user : "개발자 " 
+ - user : "개설자" 
  - user : "참여하기"
  - user : "참여대기"
  - user : "참여완료"
