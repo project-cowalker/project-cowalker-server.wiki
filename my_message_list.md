@@ -8,7 +8,6 @@
 ### 요청 헤더
 
 ```
-Content-Type : application/json
 Authorization : 토큰값
 ```
 
