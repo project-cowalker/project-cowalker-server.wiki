@@ -13,13 +13,20 @@ authorization : 로그인 토큰 값
 
 ### 요청 바디
 
-* **프로젝트**를 추천하는 경우에는 project_idx만 전달
-* **모집 공고**를 추천하는 경우에는 project_idx, recruit_idx 둘 다 전달
+* 프로젝트 추천하는 경우
 
 ```json
 {
-    "recruit_idx" : "모집 공고 id",
     "project_idx" : "프로젝트 id",
+    "reason" : "추천 이유"
+}
+```
+or
+* 모집 공고를 추천하는 경우
+```json
+{
+    "project_idx" : "프로젝트 id",
+    "recruit_idx" : "모집 공고 id",
     "reason" : "추천 이유"
 }
 ```
