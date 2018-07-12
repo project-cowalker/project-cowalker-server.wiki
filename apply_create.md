@@ -90,9 +90,9 @@ authorization : 로그인 토큰 값
 
 |**1. 추천**                                                   |
 | ------------------------------------------------------------ |
-| recommend_idx : 추천 idx<br />project_idx : 프로젝트 고유 idx (프로젝트를 추천하는 경우)<br />recruit_idx : 모집 고유 idx (모집 공고를 추천하는 경우) |
+| recommend_idx : 추천 idx<br />project_idx : 프로젝트 고유 idx <br />recruit_idx : 모집 고유 idx (모집 공고를 추천하는 경우) |
 |**2. 공유**                                                 |
-| sharer_idx : 공유하는 사람 idx<br />project_idx : 프로젝트 고유 idx (프로젝트를 추천하는 경우)<br />recruit_idx : 모집 고유 idx (모집 공고를 추천하는 경우) |
+| sharer_idx : 공유하는 사람 idx<br />project_idx : 프로젝트 고유 idx <br />recruit_idx : 모집 고유 idx (모집 공고를 추천하는 경우) |
 
 ### 요청 바디
 
