@@ -39,7 +39,7 @@ Authorization : 토큰값
 
 ```json
 {
-    "message": 'update success'
+    "message": "update success"
 }
 ```
 
