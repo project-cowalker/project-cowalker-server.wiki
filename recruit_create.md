@@ -18,7 +18,7 @@ authorization : token
     "end_date" : "2018-07-20",
     "number" : 3,
     "task": "활동",
-    "activitiy" : "활동 시간 및 기간",
+    "activity" : "활동 시간 및 기간",
     "reward" : "혜택 및 보상",
     "area" : "활동 위치(상세주소)",
     "ability" : "필요 역량과 기술",
