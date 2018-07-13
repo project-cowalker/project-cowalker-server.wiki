@@ -44,7 +44,7 @@ authorization : token
 ```json
 * btnResult  -> 총 4가지의 value값을 가진다. 
 
- - btnResult : "개발자 " 
+ - btnResult : "개설자 " 
  - btnResult : "참여하기"
  - btnResult : "참여대기"
  - btnResult : "참여완료"
