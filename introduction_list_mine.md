@@ -8,7 +8,7 @@ GET | /intro | 내 소개 페이지 조회
 
 ```
 Content-Type : application/json
-Authorization : "토큰값"
+Authorization : 토큰값
 ```
 
 ### 응답 바디
