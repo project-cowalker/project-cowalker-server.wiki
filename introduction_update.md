@@ -7,7 +7,7 @@ PUT | /intro | 내 소개 페이지 수정
 ### 요청 헤더
 
 ```
-Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxMTQsImlhdCI6MTUzMTE0MjM5NywiZXhwIjoxNTMzNzM0Mzk3fQ.6O5HTgdHMDTr6QPIJIDtZpzctplmGeMqFrLZbbWc8R4
+Authorization : 토큰값
 ```
 
 ### 요청 바디
