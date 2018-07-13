@@ -8,7 +8,7 @@ GET | /intro | 내 소개 페이지 조회
 
 ```
 Content-Type : application/json
-Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE1MzEwOTk2NDcsImV4cCI6MTUzMzY5MTY0N30.oElkCl0nyKBIUBKP9ZsZjCETymmHiVCp7h90cX2syM0
+Authorization : "토큰값"
 ```
 
 ### 응답 바디
