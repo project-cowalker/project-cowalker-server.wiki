@@ -36,7 +36,8 @@ authorization : 로그인 토큰 값
 
 ```json
 {
-    "message": "success"
+    "message": "success",
+    "sharer_idx" : 34
 }
 ```
 
