@@ -24,19 +24,22 @@ Authorization : 토큰값
             "to_user_name": "대추님",
             "from_user_name": "나",
             "contents": "저는 명짱이에용",
-            "create_at": "2018-07-12T15:37:18.489Z"
+            "create_at": "2018-07-12T15:37:18.489Z",
+            "time": "1시간 전"
         },
         {
             "to_user_name": "대추님",
             "from_user_name": "나",
             "contents": "안녕하세요.대추씨",
-            "create_at": "2018-07-12T15:35:34.765Z"
+            "create_at": "2018-07-12T15:35:34.765Z",
+            "time": "3시간 전"
         },
         {
             "to_user_name": "나",
             "from_user_name": "대추님",
             "contents": "안녕하세요, 저는 대추 언니 지현입니다",
-            "create_at": "2018-07-12T15:32:55.876Z"
+            "create_at": "2018-07-12T15:32:55.876Z",
+            "time": "3시간 전"
         }
     ]
 }
