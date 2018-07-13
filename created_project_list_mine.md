@@ -22,6 +22,7 @@ Authorization : 토큰값
     "message": "success",
     "result": [
         {
+            "project_idx": "5b4755b9d2b973301fe964a7",
             "title": "다시다시",
             "summary": "1234testㅇㅇ",
             "area": "서울",
