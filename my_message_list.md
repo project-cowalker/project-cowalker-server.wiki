@@ -24,14 +24,16 @@ Authorization : 토큰값
             "partner_name": "성누리",
             "partner_profile_url": "이미지 주소",
             "contents": "잘부탁드립니다",
-            "create_at": "2018-07-06T02:30:07.623Z"
+            "create_at": "2018-07-06T02:30:07.623Z",
+            "time": "1시간 전"
         },
         {
             "partner_idx": 3,
             "partner_name": "김가영",
             "partner_profile_url": "이미지 주소",
             "contents": "잘부탁드립니다",
-            "create_at": "2018-07-06T01:29:02.718Z"
+            "create_at": "2018-07-06T01:29:02.718Z",
+            "time": "1시간 전"
         }
     ]
 }
