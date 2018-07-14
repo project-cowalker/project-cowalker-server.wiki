@@ -21,6 +21,7 @@ Authorization : 토큰값(상관 없음)
     "message": "success",
     "result": [
         {
+            "project_idx": "5b4964e8e9f16b63fbbbbd1c",
             "title": "다시다시",
             "summary": "1234testㅇㅇ",
             "area": "서울",
@@ -33,6 +34,7 @@ Authorization : 토큰값(상관 없음)
             ]
         },
         {
+            "project_idx": "5b4964e8e9f16b63fbbbbd1c",
             "title": "다시다시2",
             "summary": "1234testㅇㅇ",
             "area": "서울",
