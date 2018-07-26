@@ -27,21 +27,24 @@ recruit_idx : 모집 공고 고유 idx
             "profile_url": "https://project-cowalker.s3.ap-northeast-2.amazonaws.com/1530870688166.png",
             "user_name": "바뀌었당",
             "position": "바뀌었당",
-            "apply_idx" : "123123123"
+            "apply_idx" : "123123123",
+            "recommend_idx": null
         },
         {
             "applicant_idx": "45",
             "profile_url": null,
             "user_name": "문대추",
             "position": null,
-             "apply_idx" : "123123123"
+            "apply_idx" : "123123123",
+            "recommend_idx": null
         },        
         {
             "applicant_idx": "3",
             "profile_url": null,
             "user_name": "김가영",
             "position": null,
-            "apply_idx" : "123123123"
+            "apply_idx" : "123123123",
+            "recommend_idx": null
         }
     ]
 }
